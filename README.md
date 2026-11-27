@@ -59,3 +59,4 @@
 - [2235. Add Two Integers](math/2235-add-two-integers.cpp) — Easy — Math
 - [221. Maximal Square](dynamic-programming/221-maximal-square.cpp) — Medium — Array, Dynamic Programming, Matrix
 - [3071. Minimum Operations to Write the Letter Y on a Grid](arrays/3071-minimum-operations-to-write-the-letter-y-on-a-grid.cpp) — Medium — Array, Matrix, Enumeration
+- [2507. Smallest Value After Replacing With Sum of Prime Factors](math/2507-smallest-value-after-replacing-with-sum-of-prime-factors.cpp) — Medium — Math, Simulation, Number Theory
